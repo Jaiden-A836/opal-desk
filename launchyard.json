@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Opal Desk",
+    "slug": "opal-desk",
+    "genre": "workflow",
+    "seed": 60177023,
+    "os_target": "all",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "task_tracker",
+        "name": "Task Tracker",
+        "desc": "Prioritized actionable items"
+      },
+      "query": {
+        "slot": "query",
+        "id": "fuzzy_search",
+        "name": "Substring Search",
+        "desc": "Case-insensitive keyword lookup"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "markdown_store",
+        "name": "Markdown Ledger",
+        "desc": "Plain-text Markdown table file",
+        "extra": {
+          "file": "items.md"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "soft",
+        "name": "Soft Cards",
+        "desc": "Rounded cards with generous spacing",
+        "extra": {
+          "font": "system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "pad": "16px",
+          "radius": "14px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "plum_focus",
+        "name": "Plum Focus",
+        "desc": "Orchid on dark plum",
+        "extra": {
+          "accent": "#E879F9",
+          "bg": "#1E1030",
+          "danger": "#FDBA74",
+          "text": "#F5E1FA"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": -8,
+      "list_limit": 74,
+      "tag_max": 21,
+      "title_max": 102,
+      "tone_shift": 4
+    },
+    "description": "Opal Desk is a workflow helper built in Rust that keeps a list of Task Tracker in a Markdown Ledger file and finds them with Substring Search. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "e71c31781d56806dad25f51760bd38692d91665c0ec51b278c702dad3bc6c461",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
